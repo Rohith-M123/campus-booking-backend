@@ -1,0 +1,106 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.centurion:campusbooking >---------------------
+[INFO] Building campusbooking 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.2.3:run (default-cli) > test-compile @ campusbooking >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ campusbooking ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ campusbooking ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 22 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ campusbooking ---
+[INFO] skip non existing resourceDirectory C:\Users\molli\Downloads\centurion-campus-venue-&-event-management\backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ campusbooking ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.2.3:run (default-cli) < test-compile @ campusbooking <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.2.3:run (default-cli) @ campusbooking ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.3)
+
+2026-02-18T18:43:36.789+05:30  INFO 20436 --- [campusbooking] [           main] c.c.c.CampusBookingApplication           : Starting CampusBookingApplication using Java 23.0.1 with PID 20436 (C:\Users\molli\Downloads\centurion-campus-venue-&-event-management\backend\target\classes started by molli in C:\Users\molli\Downloads\centurion-campus-venue-&-event-management\backend)
+2026-02-18T18:43:36.791+05:30  INFO 20436 --- [campusbooking] [           main] c.c.c.CampusBookingApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-02-18T18:43:37.373+05:30  INFO 20436 --- [campusbooking] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-18T18:43:37.428+05:30  INFO 20436 --- [campusbooking] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 49 ms. Found 3 JPA repository interfaces.
+2026-02-18T18:43:37.891+05:30  INFO 20436 --- [campusbooking] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 9093 (http)
+2026-02-18T18:43:37.900+05:30  INFO 20436 --- [campusbooking] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-18T18:43:37.900+05:30  INFO 20436 --- [campusbooking] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]
+2026-02-18T18:43:37.943+05:30  INFO 20436 --- [campusbooking] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-18T18:43:37.944+05:30  INFO 20436 --- [campusbooking] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1103 ms
+2026-02-18T18:43:38.034+05:30  INFO 20436 --- [campusbooking] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-18T18:43:38.074+05:30  INFO 20436 --- [campusbooking] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-02-18T18:43:38.095+05:30  INFO 20436 --- [campusbooking] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-18T18:43:38.244+05:30  INFO 20436 --- [campusbooking] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-18T18:43:38.261+05:30  INFO 20436 --- [campusbooking] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-18T18:43:38.529+05:30  INFO 20436 --- [campusbooking] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@709d86a2
+2026-02-18T18:43:38.531+05:30  INFO 20436 --- [campusbooking] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-18T18:43:39.199+05:30  INFO 20436 --- [campusbooking] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-18T18:43:39.254+05:30  INFO 20436 --- [campusbooking] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-18T18:43:39.576+05:30  INFO 20436 --- [campusbooking] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-02-18T18:43:39.965+05:30  WARN 20436 --- [campusbooking] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-18T18:43:40.171+05:30  INFO 20436 --- [campusbooking] [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@630fa11e, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@2cbd35f2, org.springframework.security.web.context.SecurityContextHolderFilter@39da5edb, org.springframework.security.web.header.HeaderWriterFilter@7a76e1b9, org.springframework.web.filter.CorsFilter@2bdd6203, org.springframework.security.web.authentication.logout.LogoutFilter@401358e5, com.centurion.campusbooking.security.JwtAuthenticationFilter@5ead245, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@786c7cc9, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@28d26e57, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@7489bca4, org.springframework.security.web.session.SessionManagementFilter@7d893815, org.springframework.security.web.access.ExceptionTranslationFilter@77ea06bb, org.springframework.security.web.access.intercept.AuthorizationFilter@5a52b5f8]
+2026-02-18T18:43:40.335+05:30  INFO 20436 --- [campusbooking] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 9093 (http) with context path ''
+2026-02-18T18:43:40.339+05:30  INFO 20436 --- [campusbooking] [           main] c.c.c.CampusBookingApplication           : Started CampusBookingApplication in 3.942 seconds (process running for 4.253)
+Checking Venues...
+Hibernate: select v1_0.id from venues v1_0 where v1_0.name=? limit ?
+Hibernate: select v1_0.id from venues v1_0 where v1_0.name=? limit ?
+Hibernate: select v1_0.id from venues v1_0 where v1_0.name=? limit ?
+Hibernate: insert into venues (approval_required,capacity,category,equipment,image,location,name,type) values (?,?,?,?,?,?,?,?)
+Seeded Venue: Computer Lab 1
+Hibernate: select v1_0.id from venues v1_0 where v1_0.name=? limit ?
+Hibernate: select v1_0.id from venues v1_0 where v1_0.name=? limit ?
+Hibernate: select v1_0.id from venues v1_0 where v1_0.name=? limit ?
+Hibernate: select v1_0.id from venues v1_0 where v1_0.name=? limit ?
+Hibernate: insert into venues (approval_required,capacity,category,equipment,image,location,name,type) values (?,?,?,?,?,?,?,?)
+Seeded Venue: Gallery Hall
+Venue Check Complete.
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.status from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.status from users u1_0 where u1_0.id=?
+Hibernate: update users set created_at=?,email=?,name=?,password=?,role=?,status=? where id=?
+Admin user updated: admin@cutm.ac.in
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.status from users u1_0 where u1_0.email=?
+Hibernate: insert into users (created_at,email,name,password,role,status) values (?,?,?,?,?,?)
+Coordinator user created: coord@cutm.ac.in
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.status from users u1_0 where u1_0.email=?
+Hibernate: insert into users (created_at,email,name,password,role,status) values (?,?,?,?,?,?)
+Faculty user created: sarah.w@cutm.ac.in
+2026-02-18T18:45:31.261+05:30  INFO 20436 --- [campusbooking] [nio-9093-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-18T18:45:31.262+05:30  INFO 20436 --- [campusbooking] [nio-9093-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-02-18T18:45:31.265+05:30  INFO 20436 --- [campusbooking] [nio-9093-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.status from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.status from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.status from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.status from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.status from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.status from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.status from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.status from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.status from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.status from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.status from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.status from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.status from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.status from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.status from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role,u1_0.status from users u1_0 where u1_0.email=?
+Authenticated user: faculty@cutm.ac.in, Authorities: [ROLE_FACULTY]
+Authenticated user: faculty@cutm.ac.in, Authorities: [ROLE_FACULTY]
+Hibernate: select v1_0.id,v1_0.approval_required,v1_0.capacity,v1_0.category,v1_0.equipment,v1_0.image,v1_0.location,v1_0.name,v1_0.type from venues v1_0
+Hibernate: select b1_0.id,b1_0.attendees,b1_0.booking_date,b1_0.description,b1_0.end_time,b1_0.equipment_required,b1_0.full_day,b1_0.start_time,b1_0.status,b1_0.title,b1_0.user_id,b1_0.venue_id from bookings b1_0

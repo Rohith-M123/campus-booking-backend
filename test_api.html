@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Backend API Tester</title>
+    <style>
+        body { font-family: sans-serif; max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
+        .card { border: 1px solid #ccc; padding: 1rem; margin-bottom: 1rem; border-radius: 8px; }
+        .form-group { margin-bottom: 0.5rem; }
+        label { display: block; margin-bottom: 0.25rem; font-weight: bold; }
+        input { width: 100%; padding: 0.5rem; box-sizing: border-box; }
+        button { background: #007bff; color: white; border: none; padding: 0.5rem 1rem; cursor: pointer; }
+        button:hover { background: #0056b3; }
+        pre { background: #f4f4f4; padding: 1rem; overflow-x: auto; }
+        .success { color: green; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <h1>Backend API Tester</h1>
+    <p>Current Port: <input type="number" id="port" value="9090" style="width: 80px; display: inline-block;"></p>
+
+    <div class="card">
+        <h2>Register User</h2>
+        <div class="form-group">
+            <label>Name</label>
+            <input type="text" id="regName" value="Test User">
+        </div>
+        <div class="form-group">
+            <label>Email</label>
+            <input type="email" id="regEmail" value="test@example.com">
+        </div>
+        <div class="form-group">
+            <label>Password</label>
+            <input type="password" id="regPassword" value="password123">
+        </div>
+        <div class="form-group">
+            <label>Role</label>
+            <input type="text" id="regRole" value="FACULTY">
+        </div>
+        <button onclick="register()">Register</button>
+        <pre id="regResult"></pre>
+    </div>
+
+    <div class="card">
+        <h2>Login</h2>
+        <div class="form-group">
+            <label>Email</label>
+            <input type="email" id="loginEmail" value="test@example.com">
+        </div>
+        <div class="form-group">
+            <label>Password</label>
+            <input type="password" id="loginPassword" value="password123">
+        </div>
+        <button onclick="login()">Login</button>
+        <pre id="loginResult"></pre>
+    </div>
+
+    <script>
+        async function register() {
+            const port = document.getElementById('port').value;
+            const result = document.getElementById('regResult');
+            result.textContent = 'Sending...';
+            
+            try {
+                const response = await fetch(`http://localhost:${port}/api/auth/register`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        name: document.getElementById('regName').value,
+                        email: document.getElementById('regEmail').value,
+                        password: document.getElementById('regPassword').value,
+                        role: document.getElementById('regRole').value
+                    })
+                });
+                const data = await response.json();
+                result.className = response.ok ? 'success' : 'error';
+                result.textContent = JSON.stringify(data, null, 2);
+            } catch (e) {
+                result.className = 'error';
+                result.textContent = 'Error: ' + e.message;
+            }
+        }
+
+        async function login() {
+            const port = document.getElementById('port').value;
+            const result = document.getElementById('loginResult');
+            result.textContent = 'Sending...';
+            
+            try {
+                const response = await fetch(`http://localhost:${port}/api/auth/login`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        email: document.getElementById('loginEmail').value,
+                        password: document.getElementById('loginPassword').value
+                    })
+                });
+                const data = await response.json();
+                result.className = response.ok ? 'success' : 'error';
+                result.textContent = JSON.stringify(data, null, 2);
+                
+                if (data.token) {
+                    alert('Login Successful! Token received.');
+                }
+            } catch (e) {
+                result.className = 'error';
+                result.textContent = 'Error: ' + e.message;
+            }
+        }
+    </script>
+</body>
+</html>
